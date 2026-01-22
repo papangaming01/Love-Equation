@@ -229,13 +229,13 @@ const HeartEquation = () => {
           >
             <div className="mb-6 text-6xl sm:text-7xl md:text-8xl animate-heartbeat">❤️</div>
             <p className="text-lg sm:text-xl md:text-2xl font-light leading-relaxed mb-4" style={{ color: '#ff4d6d' }}>
-              You flicker late, but shine the brightest.
+              Jotoi dekhi tomay,
             </p>
             <p className="text-lg sm:text-xl md:text-2xl font-light leading-relaxed mb-4" style={{ color: '#ff4d6d' }}>
-              Be my forever light.
+              mon bole bar bar,
             </p>
             <p className="text-2xl sm:text-3xl md:text-4xl font-bold mt-6" style={{ color: '#ff4d6d' }}>
-              I love you, Tubelight.
+              Tumi amar priyotoma Disha.
             </p>
             <button
               onClick={() => setShowMessage(false)}
